@@ -19,7 +19,7 @@ tant que la tâche ne demande que des compétences mécaniques, ça fonctionne 
 mais dès que tâche demande même la plus rudimentaire des compétences cognitives, une récompense élevée mène à une performance plus faible.  
 testé par Dan Ariely et son équipe sur des étudiants du MIT avec trois niveaux de récompense (faible, moyen, élevé)  
 Dans 8 tâches sur 9 à travers 3 expériences -dans plusieurs pays-, récompense plus élevée = performance plus faible  
-*Dan Ariely, U Gneezy, G Lowenstein & N. Mazar, Federal Reserve Bank of Boston Working Paper No. 05-11, July 2005 ; NY Times, 20 Nov. 08* [Source](../../../Persopedia/blob/master/2005-07_ARIELY%20et%20al%20-%20WP%2005-11.pdf)
+*Dan Ariely, U Gneezy, G Lowenstein & N. Mazar, Federal Reserve Bank of Boston Working Paper No. 05-11, July 2005 ; NY Times, 20 Nov. 08* [Source](../../Persopedia/blob/master/2005-07_ARIELY%20et%20al%20-%20WP%2005-11.pdf)
   
 revue de 51 études sur le thème du gain monétaire comme incentive, menée par la LSE  
 (Dr. Bernd Irlenbusch, LSE) : incentives financiers ont un impact négatif sur la performance globale  
